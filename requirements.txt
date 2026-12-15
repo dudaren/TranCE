@@ -1,0 +1,8 @@
+# Python 3.10. Install the PyTorch build appropriate for your device.
+torch==2.5.1          # built against CUDA 12.1
+torch_geometric>=2.5,<3
+numpy==2.2.6
+scipy==1.15.2
+scikit-learn==1.7.2
+pandas==2.3.3         # only for the field-experiment case study
+matplotlib==3.10.8    # only for the figure scripts
