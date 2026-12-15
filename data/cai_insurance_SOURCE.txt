@@ -1,0 +1,16 @@
+Cai, de Janvry & Sadoulet (2015) "Social Networks and the Decision to Insure"
+AEJ: Applied Economics 7(2):81-108.  Weather-insurance RCT, rural Jiangxi, China.
+
+Data source
+  Harvard Dataverse (J-PAL), doi:10.7910/DVN/CXDJM0
+  https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/CXDJM0
+
+Key files (Dataverse file IDs; download .tab, or add ?format=original for .dta):
+  5111342  0422survey.tab          individual survey: region,id,intensive,default,delay,takeup_survey,village,address,covariates
+  5111336  0422allinforawnet.tab   friendship EDGE LIST: region,id,network_id,village,network_village,address,network_address
+  5111339  0422structure_all.tab   node centralities: id,eigenvector,indegree,path_in_ind,path_out_ind
+  5111344  0422price.tab           per-village insurance price
+  5111345  rawnet.do  5111347 analysis.do  5111332 readme.txt
+
+Download the three original Stata files listed in DATA.md from the dataset page.
+Complete the provider’s guestbook if prompted.
